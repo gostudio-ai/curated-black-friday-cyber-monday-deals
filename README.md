@@ -33,7 +33,7 @@ Curated by **[GoStudio.ai](https://www.gostudio.ai/?utm_source=github&utm_medium
 * 📣 [Marketing, Social & Lead Gen](#-marketing-social--lead-gen) (65) - Social media, lead finding & outreach, email marketing, launch directories
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (28) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (21) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
-* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (74) - Notes, tasks, time tracking, focus & blocking, journaling, email
+* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (75) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 💼 [Business, Finance & Operations](#-business-finance--operations) (64) - Invoicing, expenses, customer feedback & support, e-signature, team admin
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (83) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
@@ -508,6 +508,7 @@ _Notes, tasks, time tracking, focus & blocking, journaling, email_
 - **[Roost](https://roostmail.app/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **14% OFF** Lifetime ($29 → $25, 3 Macs, every future update) · auto-applied, no code · 🗓 ~~Nov 27, 2026 - Dec 1, 2026~~<br>Native Mac mail app for many inboxes: several Gmails, Outlook, iCloud, Zoho, Yandex and any IMAP in one keyboard-first window, with mail kept on your Mac
 - **[DoMyWork](https://domywork.ai/bf2026/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **First 3 months free** for new companies, all features and unlimited agents · no card, no code needed · 🗓 ~~Nov 26, 2026 - Nov 30, 2026~~<br>Workspace with databases, docs, tasks and dashboards, where your team and AI agents work together
 - **[Caddy Docs](https://apps.apple.com/us/app/caddy-docs/id6802867430?mt=12&utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **Black Friday price $12.99** one-time on the Mac App Store · no code needed · 🗓 ~~Nov 25, 2026 - Dec 1, 2026~~<br>Colorful tabs at the edge of your Mac hold each project's files, PDFs and notebook, with animated desktop pets living on them
+- **[Taskade Genesis](https://www.taskade.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** the first year of a yearly plan · code `CYBER` · new subscribers only · Pro from $10/mo billed yearly ($120 before code) · 🗓 Dec 3, 2026 - Dec 31, 2026<br>Taskade Genesis turns one prompt into a working app; Taskade EVE runs agents, automations and projects in one workspace
 
 <sub>[↑ Back to contents](#-contents)</sub>
 
